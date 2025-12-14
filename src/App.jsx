@@ -29,7 +29,7 @@ function App() {
       {/* Footer */}
       <footer className="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-sm border-t py-4">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-600">
-          Built with Li.Fi • Testnet Only • Not Audited
+          Built with Li.Fi • Not Audited
         </div>
       </footer>
     </div>
